@@ -6,3 +6,4 @@ Public privacy policy pages for Adlivetech apps:
 - Rookly: https://ashishadlivetech.github.io/wordloom-privacy/rookly/
 - Noughtly: https://ashishadlivetech.github.io/wordloom-privacy/noughtly/
 - Bhakti Panchang: https://ashishadlivetech.github.io/wordloom-privacy/bhakti-panchang/
+- DawaiTime: https://ashishadlivetech.github.io/wordloom-privacy/dawaitime/
