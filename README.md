@@ -9,3 +9,4 @@ Public privacy policy pages for Adlivetech apps:
 - DawaiTime: https://ashishadlivetech.github.io/wordloom-privacy/dawaitime/
 - ThagiCheck: https://ashishadlivetech.github.io/wordloom-privacy/thagicheck/
 - PaisaDiary: https://ashishadlivetech.github.io/wordloom-privacy/paisadiary/
+- BolEnglish: https://ashishadlivetech.github.io/wordloom-privacy/bolenglish/
